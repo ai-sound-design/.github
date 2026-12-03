@@ -2,6 +2,8 @@
 
 AI-assisted sound design for film: spotting, sound recommendation, sound generation and a hybrid of the three, as a Pro Tools plugin or in the browser.
 
+**[Project page](https://ai-sound-design.github.io/)**: the method behind the hybrid mode, *Synthetic Reference Audio*, with listening examples, the tool on video and the study with professional film sound designers.
+
 **[Download the installer](https://github.com/ai-sound-design/installer/releases/latest)**: one app that installs and updates everything (backend, web UI, Pro Tools plugin and sound database), for Macs with Apple Silicon and for Windows PCs with an NVIDIA GPU; on Windows in Docker Desktop or directly on the PC.
 
 https://github.com/user-attachments/assets/3a90ff92-48a6-47b8-af89-0fbce9474ac2
